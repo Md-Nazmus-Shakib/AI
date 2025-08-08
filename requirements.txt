@@ -1,0 +1,25 @@
+#LangChain Core
+langchain
+langchain-core 
+#groq_chat moedel
+langchain_groq
+
+
+
+langchain-anthropic
+
+langchain-google-genai
+google-generativeai
+
+langchain-huggingface
+transformers
+huggingface-hub
+sentence-transformers
+
+#enviroment variable management
+python-dotenv
+
+# machine-learning utilities
+numpy
+scikit-learn
+

@@ -1,0 +1,13 @@
+from langchain_huggingface import ChatHuggingFace, HuggingFaceEndpoint
+from dotenv import load_dotenv  
+
+load_dotenv()
+
+llm=HuggingFaceEndpoint(
+    repo_id="moonshotai/Kimi-K2-Instruct",
+    task="text-generation"
+    )
+
+model=ChatHuggingFace(llm=llm)
+result=model.invoke("Tell me something about Excel Technologies Bangladesh")
+print(result.content)
